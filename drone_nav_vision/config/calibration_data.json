@@ -1,0 +1,15 @@
+{
+  "arena_corners_m": [
+    [0.0, 0.0],
+    [20.0, 0.0],
+    [20.0, 20.0],
+    [0.0, 20.0]
+  ],
+  "camera_fov_deg": 75.0,
+  "depth_calibration": {
+    "ref_1m_intensity": 220.0,
+    "ref_3m_intensity": 95.0,
+    "min_range_m": 0.4,
+    "max_range_m": 6.0
+  }
+}
